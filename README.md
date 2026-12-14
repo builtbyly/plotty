@@ -2,6 +2,8 @@
 
 Plotty is a small map utility for inspecting geographic data in the browser. You can paste or drop supported inputs onto the map and immediately visualize routes, points, polygons, and navigation logs.
 
+https://builtbyly.github.io/plotty/
+
 <img width="1724" alt="Plotty screenshot" src="https://github.com/user-attachments/assets/46552d94-52f0-4cc3-b6e5-ca0d56611faa">
 
 ## What It Does
